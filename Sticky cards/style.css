@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&display=swap');
+
+:root {
+    --base-100: #eee9e5;
+    --base-200: #c5ee5a;
+    --base-300: #ff5490;
+    --base-400: #7e6dff;
+    --base-500: #f08bff;
+    --base-600: #ffffff;
+    --base-700: #111111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter Tight", sans-serif;
+    background-color: var(--base-100);
+}
+
+h1,
+h3 {
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+
+h1 {
+    font-size: clamp(3rem, 5vw, 7rem);
+}
+
+h3 {
+    font-size: clamp(1.5rem, 3vw, 4.5rem);
+}
+
+section {
+    position: relative;
+    width: 100%;
+    height: 100svh;
+    padding: 2rem;
+    overflow: hidden;
+}
+
+.intro,
+.outro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.spotlight {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.spotlight-cards {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    perspective: 1200px;
+}
+
+.spotlight-cards .card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 70%;
+    aspect-ratio: 21 / 8;
+    border-radius: 1.25rem;
+    display: flex;
+    flex-direction: row;
+    will-change: transform;
+    overflow: hidden;
+}
+
+.card-info {
+    flex: 1;
+    padding: 2rem 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-top {
+    display: flex;
+    align-items: center;
+    gap: 0;
+}
+
+.card-number {
+    width: 3.5rem;
+    font-size: clamp(0.7rem, 0.8vw, 0.85rem);
+    font-weight: 700;
+}
+
+.card-label {
+    font-size: clamp(0.7rem, 0.8vw, 0.85rem);
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.card-bottom {
+    display: flex;
+    align-items: flex-end;
+    gap: 4rem;
+}
+
+.card-bottom h3 {
+    font-size: clamp(2rem, 4vw, 4.5rem);
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.card-bottom p {
+    font-size: clamp(0.65rem, 0.8vw, 0.85rem);
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 28ch;
+    text-transform: uppercase;
+}
+
+.card-image {
+    flex: 0 0 36%;
+    padding: 0.6rem;
+}
+
+.card-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.card#card1 {
+    background-color: var(--base-200);
+    color: var(--base-700);
+}
+
+.card#card2 {
+    background-color: var(--base-300);
+    color: var(--base-100);
+}
+
+.card#card3 {
+    background-color: var(--base-400);
+    color: var(--base-700);
+}
+
+.card#card4 {
+    background-color: var(--base-500);
+    color: var(--base-700);
+}
+
+.card#card5 {
+    background-color: var(--base-600);
+    color: var(--base-700);
+}
+
+@media (max-width: 1000px) {
+    .spotlight-cards .card {
+        width: 90%;
+        aspect-ratio: auto;
+        height: 55%;
+    }
+
+    .card-info {
+        padding: 1.5rem;
+    }
+
+    .card-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .card-image {
+        flex: 0 0 35%;
+    }
+}

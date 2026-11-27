@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky cards</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "gsap": "../node_modules/gsap/index.js",
+                "gsap/ScrollTrigger": "../node_modules/gsap/ScrollTrigger.js",
+                "three": "../node_modules/three/build/three.module.js",
+                "lenis": "../node_modules/lenis/dist/lenis.mjs",
+                "html2canvas": "../node_modules/html2canvas/dist/html2canvas.esm.js"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <section class="intro">
+        <h1 class="intro">Stack the Deck</h1>
+    </section>
+
+    <section class="spotlight">
+        <div class="spotlight-cards">
+            <div class="card" id="card1">
+                <div class="card-info">
+                    <div class="card-top">
+                        <span class="card-number">(1)</span>
+                        <span class="card-label">NEW BRANDS</span>
+                    </div>
+                    <div class="card-bottom">
+                        <h3>Brand<br>Creation</h3>
+                        <p>For new businesses or products that need a clear idea, name, identity and launch-ready
+                            communication.</p>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://unsplash.com/photos/brown-leather-sofa-and-wooden-table-Ap2pZa9NEPg?w=500&h=500"
+                        alt="Launch">
+                </div>
+            </div>
+            <div class="card" id="card2">
+                <div class="card-info">
+                    <div class="card-top">
+                        <span class="card-number">(2)</span>
+                        <span class="card-label">STRATEGY</span>
+                    </div>
+                    <div class="card-bottom">
+                        <h3>Brand<br>Iteration</h3>
+                        <p>For existing brands ready to evolve their positioning, messaging and visual direction.</p>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&h=500&fit=crop&q=80"
+                        alt="Iterate">
+                </div>
+            </div>
+            <div class="card" id="card3">
+                <div class="card-info">
+                    <div class="card-top">
+                        <span class="card-number">(3)</span>
+                        <span class="card-label">DESIGN</span>
+                    </div>
+                    <div class="card-bottom">
+                        <h3>Visual<br>Refinement</h3>
+                        <p>Sweating the details across typography, color, layout and motion to elevate the experience.
+                        </p>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=500&h=500&fit=crop&q=80"
+                        alt="Refine">
+                </div>
+            </div>
+            <div class="card" id="card4">
+                <div class="card-info">
+                    <div class="card-top">
+                        <span class="card-number">(4)</span>
+                        <span class="card-label">PRODUCTION</span>
+                    </div>
+                    <div class="card-bottom">
+                        <h3>Polish &<br>Finish</h3>
+                        <p>Smoothing every edge. Making the product feel effortless and intentional to use.</p>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&h=500&fit=crop&q=80"
+                        alt="Polish">
+                </div>
+            </div>
+            <div class="card" id="card5">
+                <div class="card-info">
+                    <div class="card-top">
+                        <span class="card-number">(5)</span>
+                        <span class="card-label">LAUNCH</span>
+                    </div>
+                    <div class="card-bottom">
+                        <h3>Ship<br>It</h3>
+                        <p>Delivering the final product out into the world with confidence and clarity.</p>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=500&h=500&fit=crop&q=80"
+                        alt="Ship It">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="outro">
+        <h1>Now Scroll back up</h1>
+    </section>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

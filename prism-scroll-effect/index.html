@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prism Scroll Effect</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "gsap": "../node_modules/gsap/index.js",
+                "gsap/ScrollTrigger": "../node_modules/gsap/ScrollTrigger.js",
+                "three": "../node_modules/three/build/three.module.js",
+                "lenis": "../node_modules/lenis/dist/lenis.mjs",
+                "html2canvas": "../node_modules/html2canvas/dist/html2canvas.esm.js"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <section class="intro">
+        <h1>Genesis</h1>
+    </section>
+
+    <section class="images">
+        <div class="img"><img src="./img1.jpg" alt=""></div>
+        <div class="img"><img src="./img2.jpg" alt=""></div>
+        <div class="img"><img src="./img3.jpg" alt=""></div>
+        <div class="img"><img src="./img4.jpg" alt=""></div>
+        <div class="img"><img src="./img5.jpg" alt=""></div>
+    </section>
+
+    <section class="outro">
+        <h1>Epilogue</h1>
+    </section>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

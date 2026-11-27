@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Instrument Serif', serif;
+}
+
+h1 {
+    font-size: clamp(2rem, 3vw, 4rem);
+    font-weight: 500;
+}
+
+section {
+    position: relative;
+    width: 100%;
+    padding: 2rem;
+    background-color: #141414;
+    color: #fff;
+    overflow: hidden;
+}
+
+.intro,
+.outro {
+    height: 100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.spotlight {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20rem 2rem;
+}
+
+.letter {
+    width: 50%;
+    max-width: 700px;
+    background-color: #fff;
+    color: #2a2a2a;
+    padding: 5rem 4rem;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: clamp(1rem, 1.3vw, 1.35rem);
+    line-height: 1.8;
+}
+
+.letter p {
+    font-weight: 400;
+}
+
+.letter-date {
+    font-size: 0.9em;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+
+.letter-greeting {
+    font-size: 1.15em;
+    font-style: italic;
+}
+
+.letter-closing {
+    margin-top: 1rem;
+    font-style: italic;
+}
+
+.letter-signature {
+    font-size: 1.4em;
+    font-weight: 500;
+}
+
+.letter-canvas {
+    display: block;
+    margin: 0 auto;
+}
+
+@media(max-width: 1000px) {
+    .letter {
+        width: 90%;
+        padding: 4rem 2rem;
+    }
+}
